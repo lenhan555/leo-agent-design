@@ -1,0 +1,6 @@
+{
+  "name": "pulse-dash",
+  "version": "0.1.0",
+  "description": "A colorful session dashboard above the prompt: cost, context, turns, agent time and rate-limit rings.",
+  "types": "./types/index.d.ts"
+}
